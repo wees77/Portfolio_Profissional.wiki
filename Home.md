@@ -36,13 +36,18 @@ Exemplo: Java, Node.js, Swing, Express, Prisma, Git, GitHub, VSCode, HTML, CSS.
 | Risco                                        | Probabilidade | Impacto | Estratégia de mitigação                                      |
 |----------------------------------------------|---------------|---------|--------------------------------------------------------------|
 |Falta de tempo para atualização do portifólio | Média         | Médio   | Definir cronograma de revisões mensais                       |
-|                                              |               |         |                                                              |
 |Dificuldade na estrutura de layout responsivo | Baixa         | Médio   | Utilizar frameworks ou _templates_ baseados em boas práticas |
-|                                              |               |         |                                                              |
 | Conteúdo desatualizado                       | Média         | Alto    | Revisar e atualizar o portfólio a cada novo projeto ou curso | 
-|                                              |               |         |                                                              |
 | Perda de acesso ao GitHub                    | Baixa         | Alto    | Fazer backup local e manter credenciais seguras              |
+
 # Equipe do Projeto
 | Nome          | Função        | Responsabilidade                                                |
 |---------------|---------------|-----------------------------------------------------------------|
 | Weslei Santos | Desenvolvedor | Planejamento, desenvolvimento, testes e manutenção do portfólio |
+# Orçamento
+| Descrição                | Valor por Hora    | Tipo      |   
+|--------------------------|-------------------|-----------|
+| Custo de desenvolvimento | R$ 20,00          | Saída     |
+|                                                          |
+| Total                    | 5 horas X R$20,00 | R$ 100,00 |                        | 
+
