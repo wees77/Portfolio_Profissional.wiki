@@ -1,5 +1,4 @@
-# Nome do Projeto:
-## Portfólio Pessoal – Weslei Santos
+# Portfólio Pessoal – Weslei Santos
 # Versão de Controle
 
 | Versão | Data       | Autor         | Nota de Revisão              |
